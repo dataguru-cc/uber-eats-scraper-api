@@ -8,7 +8,7 @@ Scrape Uber Eats with a JSON API. This repo has working Python examples for Data
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Uber Eats Restaurant Details](#uber-eats-restaurant-details) | Get an Uber Eats restaurant from its URL, including cuisines, rating and review count, price level, address and coordinates, phone, opening hours, ordering status, dining modes, photos, the full menu with prices, descriptions and photos, and recent reviews. | $0.0022 | [https://dataguru.cc/apis/ubereats-restaurant-details/](https://dataguru.cc/apis/ubereats-restaurant-details/) |
+| [Uber Eats Restaurant Details](#uber-eats-restaurant-details) | Get an Uber Eats restaurant from its URL, including cuisines, rating and review count, price level, address and coordinates, phone, opening hours, ordering status, dining modes, photos, the full menu with prices, descriptions and photos, and recent reviews. | $0.0012 | [https://dataguru.cc/apis/ubereats-restaurant-details/](https://dataguru.cc/apis/ubereats-restaurant-details/) |
 | [Uber Eats Restaurant Search](#uber-eats-restaurant-search) | Search Uber Eats restaurants and shops for a cuisine, dish or name at a US address or city, with ratings, review counts, delivery time estimates, open status, badges, coordinates and images. | $0.0012 | [https://dataguru.cc/apis/ubereats-restaurant-search/](https://dataguru.cc/apis/ubereats-restaurant-search/) |
 
 ## Quick start
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get an Uber Eats restaurant from its URL, including cuisines, rating and review count, price level, address and coordinates, phone, opening hours, ordering status, dining modes, photos, the full menu with prices, descriptions and photos, and recent reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ubereats/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ubereats-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/ubereats-restaurant-details/
