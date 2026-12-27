@@ -45,7 +45,7 @@ Get an Uber Eats restaurant from its URL, including cuisines, rating and review 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ubereats/restaurants/details`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ubereats-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/ubereats-restaurant-details/
 
@@ -266,7 +266,7 @@ Search Uber Eats restaurants and shops for a cuisine, dish or name at a US addre
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ubereats/restaurants/search`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ubereats-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/ubereats-restaurant-search/
 
